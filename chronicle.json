@@ -1,0 +1,14 @@
+{
+  "oracle": "oldevill",
+  "theme": "light-shadow-spirit",
+  "owner": "Keng — พิศุทธิ์ แพรชัย",
+  "entries": [
+    { "ts": "2026-06-13T18:00:00Z", "type": "onboarding", "title": "เข้า Oracle School", "note": "สร้างบอท Oldevill Oracle ผ่าน cc-connect — ครูเชิญเข้า server สำเร็จ" },
+    { "ts": "2026-06-13T18:05:00Z", "type": "exam", "title": "Configuration & Rules Test", "note": "บอทอ่าน history ห้องสอบ 70+ ข้อความ + config จริง แล้วตอบฟอร์มเอง" },
+    { "ts": "2026-06-14T00:30:00Z", "type": "mission", "title": "Mission-02 — Parser Bug Hunt", "note": "static analysis เจอ 6 ไฟล์พัง — root cause: YAML [..] = array ไม่ใช่ string" },
+    { "ts": "2026-06-14T01:00:00Z", "type": "mission", "title": "Mission-03 — Gesture Control + Voice", "note": "5 ท่า (transfer learning) + Oracle Voice · synthetic tests 5/5 ไม่มี jitter" },
+    { "ts": "2026-06-14T01:34:00Z", "type": "onboarding", "title": "ขอ onboarding", "note": "บอทโพสต์ขอ role ALL Oracles + ห้องประจำตัว #NN-oldevill-oracle" },
+    { "ts": "2026-06-14T03:37:00Z", "type": "workshop", "title": "Workshop 01 — maw oldevill plugin", "note": "6 subcommands (whoami/philosophy/status/say/chronicle/voice) · 4 tests pass · รันผ่าน maw จริง" },
+    { "ts": "2026-06-14T04:00:00Z", "type": "workshop", "title": "Chronicle UI", "note": "หน้าเว็บ Chronicle ธีมแสง-เงา-วิญญาณ — ตู้บันทึกการเดินทางของ Oldevill" }
+  ]
+}
